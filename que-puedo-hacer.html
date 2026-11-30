@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>¿Qué puedo hacer? - Maitén Cooperativa</title>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo-container">
+      <img src="6imagen.png" alt="Maitén Cooperativa de Crédito" class="logo-img">
+    </a>
+
+    <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav id="mobileNav" class="mobile-nav">
+      <ul class="nav-links">
+        <li class="nav-item-dropdown" id="prestamosDropdown">
+          <div class="dropdown-header-row">
+            <a href="prestamos.html" class="dropdown-trigger">
+              <i class="fa-solid fa-hand-holding-dollar"></i>
+              <span>Préstamos <i class="fa-solid fa-chevron-down dropdown-inline-chevron"></i></span>
+            </a>
+            <button type="button" class="dropdown-arrow dropdown-arrow-mobile" id="prestamosArrow"
+              aria-label="Desplegar opciones de préstamos" aria-expanded="false">
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+          </div>
+          <ul class="dropdown-menu">
+            <li><a href="jubilados-caja-cordoba.html">Jubilados y pensionados de la Caja de Córdoba</a></li>
+            <li><a href="gendarmeria-activo.html">Personal Activo de Gendarmeria</a></li>
+            <li><a href="simulador-prestamos.html">Simulador de Préstamos</a></li>
+          </ul>
+        </li>
+        <li><a href="#"><i class="fa-solid fa-money-bill-trend-up"></i><span>Beneficios</span></a></li>
+        <li><a href="index.html#quienes-somos"><i class="fa-solid fa-users"></i><span>Quiénes somos</span></a></li>
+        <li><a href="index.html#contacto"><i class="fa-solid fa-envelope"></i><span>Contacto</span></a></li>
+        <li><a href="index.html#ubicacion"><i class="fa-solid fa-location-dot"></i><span>Ubicación</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="pantalla-vacia">
+    <h1>Qué puedo hacer</h1>
+  </main>
+
+  <a href="chatbot.html" class="chatbot-float" title="Asistente virtual - Próximamente">
+    <span class="chatbot-bubble">Próximamente</span>
+    <div class="chatbot-icon"><i class="fa-solid fa-robot"></i></div>
+  </a>
+
+  <a href="https://api.whatsapp.com/send?phone=541171016617" target="_blank" rel="noopener noreferrer"
+    class="whatsapp-float" title="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span>Consultanos por WhatsApp</span>
+  </a>
+
+  <footer class="site-footer">
+    <div class="footer-main">
+      <div class="footer-col">
+        <img src="9imagen.png" alt="Maitén Cooperativa de Crédito" class="footer-logo">
+      </div>
+
+      <div class="footer-info">
+        <p>
+          Viamonte 1336 6to, 38<br>
+          (C1053ACB) Buenos Aires, Argentina<br>
+          Tel: +54 9 11 7101-6617<br>
+          <a href="mailto:comercial@maitencoop.com.ar">comercial@maitencoop.com.ar</a><br>
+          <a href="mailto:comunicacion@maitencoop.com.ar">comunicacion@maitencoop.com.ar</a>
+        </p>
+        <p>
+          <strong>Matrícula INAES N° 29.971</strong> (Resolución 113.665/2005)<br>
+          Entidad N° 257 autorizada por la Caja de Jubilaciones y Pensiones de la Provincia de Córdoba.<br>
+          Código Gendarmería Nacional para créditos: 202.241.
+        </p>
+      </div>
+
+      <div class="footer-social">
+        <a href="https://www.facebook.com/maiten.cooperativa.ltda" target="_blank" rel="noopener noreferrer"
+          aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/maiten.cooperativa/" target="_blank" rel="noopener noreferrer"
+          aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://api.whatsapp.com/send?phone=541171016617" target="_blank" rel="noopener noreferrer"
+          aria-label="WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Maitén Cooperativa de Crédito</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById("menuToggle");
+      const nav = document.getElementById("mobileNav");
+      const dropdown = document.getElementById("prestamosDropdown");
+      const arrowBtn = document.getElementById("prestamosArrow");
+      if (!toggle || !nav) return;
+
+      function setMenuState(abierto) {
+        nav.classList.toggle("is-open", abierto);
+        toggle.classList.toggle("is-open", abierto);
+        toggle.setAttribute("aria-expanded", abierto ? "true" : "false");
+        const icono = toggle.querySelector("i");
+        if (icono) {
+          icono.className = abierto ? "fa-solid fa-xmark" : "fa-solid fa-bars";
+        }
+        if (!abierto && dropdown && arrowBtn) {
+          dropdown.classList.remove("is-expanded");
+          arrowBtn.setAttribute("aria-expanded", "false");
+        }
+      }
+
+      if (arrowBtn && dropdown) {
+        arrowBtn.addEventListener("click", function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          const expandido = dropdown.classList.toggle("is-expanded");
+          arrowBtn.setAttribute("aria-expanded", expandido ? "true" : "false");
+        });
+      }
+
+      toggle.addEventListener("click", function () {
+        const abierto = !nav.classList.contains("is-open");
+        setMenuState(abierto);
+      });
+
+      nav.querySelectorAll("a").forEach(function (enlace) {
+        enlace.addEventListener("click", function () {
+          setMenuState(false);
+        });
+      });
+
+      // Deslizar con el dedo para cambiar de panel en el carrusel
+      const track = document.getElementById("heroTrack");
+      const dots = document.querySelectorAll("#heroDots .dot");
+      if (track && dots.length > 0) {
+        let startX = 0;
+        let currentIdx = 0;
+        const total = dots.length;
+
+        function moverPanel(idx) {
+          currentIdx = (idx + total) % total;
+          track.style.transform = `translateX(-${currentIdx * 100}%)`;
+          dots.forEach((d, i) => d.classList.toggle("active", i === currentIdx));
+        }
+
+        track.addEventListener("touchstart", function (e) {
+          startX = e.touches[0].clientX;
+        }, {passive: true});
+
+        track.addEventListener("touchend", function (e) {
+          const diffX = startX - e.changedTouches[0].clientX;
+          if (Math.abs(diffX) > 45) {
+            moverPanel(diffX > 0 ? currentIdx + 1 : currentIdx - 1);
+          }
+        }, {passive: true});
+      }
+    })();
+  </script>
+
+</body>
+
+</html>
