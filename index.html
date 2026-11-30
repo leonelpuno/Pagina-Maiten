@@ -1,0 +1,526 @@
+<!DOCTYPE html>
+<html lang="es-AR">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Maitén Cooperativa de Crédito</title>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+  <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+  <header class="navbar">
+    <a href="index.html" class="logo-container">
+      <img src="6imagen.png" alt="Maitén Cooperativa de Crédito" class="logo-img">
+    </a>
+
+    <button type="button" class="menu-toggle" id="menuToggle" aria-label="Abrir menú" aria-expanded="false">
+      <i class="fa-solid fa-bars"></i>
+    </button>
+
+    <nav id="mobileNav" class="mobile-nav">
+      <ul class="nav-links">
+        <li class="nav-item-dropdown" id="prestamosDropdown">
+          <div class="dropdown-header-row">
+            <a href="prestamos.html" class="dropdown-trigger">
+              <i class="fa-solid fa-hand-holding-dollar"></i>
+              <span>Préstamos <i class="fa-solid fa-chevron-down dropdown-inline-chevron"></i></span>
+            </a>
+            <button type="button" class="dropdown-arrow dropdown-arrow-mobile" id="prestamosArrow"
+              aria-label="Desplegar opciones de préstamos" aria-expanded="false">
+              <i class="fa-solid fa-chevron-down"></i>
+            </button>
+          </div>
+          <ul class="dropdown-menu">
+            <li><a href="jubilados-caja-cordoba.html">Jubilados y pensionados de la Caja de Córdoba</a></li>
+            <li><a href="gendarmeria-activo.html">Personal Activo de Gendarmeria</a></li>
+            <li><a href="simulador-prestamos.html">Simulador de Préstamos</a></li>
+          </ul>
+        </li>
+        <li><a href="#"><i class="fa-solid fa-money-bill-trend-up"></i><span>Beneficios</span></a></li>
+        <li><a href="index.html#quienes-somos"><i class="fa-solid fa-users"></i><span>Quiénes somos</span></a></li>
+        <li><a href="index.html#contacto"><i class="fa-solid fa-envelope"></i><span>Contacto</span></a></li>
+        <li><a href="index.html#ubicacion"><i class="fa-solid fa-location-dot"></i><span>Ubicación</span></a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <section class="hero-section" aria-label="Destacados de Maitén">
+    <div class="hero-slides-track" id="heroTrack">
+
+      <div class="hero-slide slide-1">
+        <div class="hero-card">
+          <div class="hero-subtitle">Caja de Córdoba</div>
+          <h1>Préstamos para jubilados y pensionados</h1>
+          <span class="hero-wave">~~~~</span>
+          <p>Hasta $5.000.000, con descuento directo del recibo de haberes. Consultá tu disponibilidad crediticia de
+            forma simple por WhatsApp.</p>
+          <a href="#prestamos" class="btn-hero">Más información</a>
+        </div>
+      </div>
+
+      <div class="hero-slide slide-2">
+        <div class="hero-card">
+          <div class="hero-subtitle">Gendarmería Nacional</div>
+          <h2>Préstamos para personal activo</h2>
+          <span class="hero-wave">~~~~</span>
+          <p>Hasta $5.000.000, plazos de 12, 18 y 24 meses, trámite digital y liquidación en 24 horas.</p>
+          <a href="prestamos.html" class="btn-hero">Ver requisitos</a>
+        </div>
+      </div>
+
+      <div class="hero-slide slide-3">
+        <div class="hero-card">
+          <div class="hero-subtitle">Maitén Cooperativa</div>
+          <h2>Atención ágil, transparente y personalizada</h2>
+          <span class="hero-wave">~~~~</span>
+          <p>Te acompañamos con soluciones financieras claras, atención de calidad y asesoramiento cercano en cada
+            etapa.</p>
+          <a href="#quienes-somos" class="btn-hero">Conocé Maitén</a>
+        </div>
+      </div>
+
+    </div>
+
+    <button type="button" class="carousel-arrow arrow-left" id="prevSlide" aria-label="Panel anterior">
+      <i class="fa-solid fa-chevron-left"></i>
+    </button>
+
+    <button type="button" class="carousel-arrow arrow-right" id="nextSlide" aria-label="Siguiente panel">
+      <i class="fa-solid fa-chevron-right"></i>
+    </button>
+
+    <div class="carousel-dots" id="heroDots">
+      <button type="button" class="dot active" data-slide="0" aria-label="Panel 1"></button>
+      <button type="button" class="dot" data-slide="1" aria-label="Panel 2"></button>
+      <button type="button" class="dot" data-slide="2" aria-label="Panel 3"></button>
+    </div>
+  </section>
+
+  <div class="cta-accion-wrapper">
+    <a href="que-puedo-hacer.html" class="btn-que-puedo-hacer">
+      <i class="fa-solid fa-circle-question"></i>
+      ¿Qué puedo hacer?
+    </a>
+  </div>
+
+  <section class="que-necesitas-box" aria-label="Accesos rápidos">
+    <div class="que-necesitas-panel">
+      <h3>¿Qué necesitás?</h3>
+      <div class="necesitas-grid">
+        <a href="#prestamos" class="necesitas-item">Préstamos</a>
+        <a href="#quienes-somos" class="necesitas-item">Beneficios</a>
+        <a href="que-puedo-hacer.html" class="necesitas-item">Asistencia</a>
+        <a href="#contacto" class="necesitas-item">Contacto</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="seccion-prestamos" id="prestamos">
+    <h2>Elegí tu línea de préstamo</h2>
+    <p class="subtitulo">Conocé las opciones vigentes de Maitén y accedé a la información específica de cada línea.</p>
+
+    <div class="cards-grid">
+
+      <article class="prestamo-card">
+        <img src="2imagen.jpg" alt="Jubilados y pensionados">
+        <p>Línea de préstamo destinada a jubilados y pensionados que cobran sus haberes en la Caja de Jubilaciones,
+          Pensiones y Retiros de Córdoba.</p>
+        <a href="prestamos.html" class="btn-azul">Ver préstamo</a>
+      </article>
+
+      <article class="prestamo-card">
+        <img src="3imagen.jpg" alt="Personal de Gendarmería">
+        <p>Línea de préstamo para gendarmes activos de todo el país, con trámite digital, descuento de haberes y
+          liquidación ágil.</p>
+        <a href="prestamos.html" class="btn-azul">Ver requisitos</a>
+      </article>
+    </div>
+  </section>
+
+  <section id="quienes-somos">
+    <div class="institucional-contenido">
+      <div class="quienes-somos-card">
+        <h2>Quiénes somos</h2>
+        <p class="destacado">Bienvenidos a Cooperativa Maitén, tu aliado financiero en Argentina.</p>
+        <p>Desde nuestros orígenes, nos hemos comprometido a proporcionar a nuestros asociados las mejores soluciones
+          financieras, fomentando el bienestar económico de nuestra comunidad.</p>
+      </div>
+
+      <div class="por-que-maiten-panel">
+        <h3>¿Por qué elegir Maitén?</h3>
+        <div class="pilares-linea">
+          <span>Atención personalizada</span>
+          <span class="separador">·</span>
+          <span>Seguridad</span>
+          <span class="separador">·</span>
+          <span>Confidencialidad</span>
+          <span class="separador">·</span>
+          <span>Facilidad de gestión</span>
+        </div>
+      </div>
+
+      <div class="bloque-texto-institucional">
+        <h3>Nuestra Misión</h3>
+        <p>Nuestra misión es simple pero poderosa: mejorar la vida de nuestros asociados a través de servicios
+          financieros justos y accesibles. Estamos aquí para apoyarte en tu viaje hacia la prosperidad financiera,
+          proporcionando las herramientas y el asesoramiento que necesitas para alcanzar tus metas.</p>
+      </div>
+
+      <div class="bloque-texto-institucional">
+        <h3>Nuestra Historia</h3>
+        <p>Fundada en 2000, Maitén ha crecido a partir de la visión de un grupo de líderes que entendieron la
+          importancia de la cooperación y la solidaridad. Lo que comenzó como una pequeña comunidad financiera ha
+          evolucionado hasta convertirse en una de las cooperativas de crédito más confiables de Argentina. A lo largo
+          de los años, hemos mantenido nuestro compromiso con los valores cooperativos, la equidad y la transparencia.
+        </p>
+      </div>
+
+      <div class="bloque-texto-institucional" id="testimonios">
+        <h3>Testimonios</h3>
+        <div class="testimonios-box">
+          <p>Testimonio de socio (a completar)</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="ubicacion" class="encontranos-section" aria-label="Ubicación de Maitén">
+    <div class="encontranos-card">
+      <div class="encontranos-info">
+        <h2>Encontranos</h2>
+        <p class="encontranos-direccion">
+          Nos ubicamos en <strong>Viamonte 1336 6to, 38</strong><br>
+          (C1053ACB) Buenos Aires, Argentina
+        </p>
+      </div>
+
+      <div class="encontranos-mapa">
+        <iframe title="Mapa de ubicación de Maitén Cooperativa de Crédito"
+          src="https://www.google.com/maps?q=Viamonte+1336,+Buenos+Aires,+Argentina&output=embed" loading="lazy"
+          referrerpolicy="no-referrer-when-downgrade" allowfullscreen>
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <a href="chatbot.html" class="chatbot-float" title="Asistente virtual - Próximamente">
+    <span class="chatbot-bubble">Próximamente</span>
+    <div class="chatbot-icon"><i class="fa-solid fa-robot"></i></div>
+  </a>
+
+  <a href="https://api.whatsapp.com/send?phone=541171016617&text=Hola%2C%20quiero%20consultar%20por%20los%20pr%C3%A9stamos%20de%20Mait%C3%A9n."
+    target="_blank" rel="noopener noreferrer" class="whatsapp-float" title="Contactar por WhatsApp">
+    <i class="fa-brands fa-whatsapp"></i>
+    <span>Consultanos por WhatsApp</span>
+  </a>
+
+  <script>
+    (function () {
+      const track = document.getElementById('heroTrack');
+      const prevBtn = document.getElementById('prevSlide');
+      const nextBtn = document.getElementById('nextSlide');
+      const dots = document.querySelectorAll('#heroDots .dot');
+      if (!track || dots.length === 0) return;
+
+      const originalSlides = Array.from(track.children);
+      const totalSlides = originalSlides.length;
+      if (totalSlides < 2) return;
+
+      // Clones para bucle infinito real sin rebobinado
+      const firstClone = originalSlides[0].cloneNode(true);
+      const lastClone = originalSlides[totalSlides - 1].cloneNode(true);
+      firstClone.setAttribute('aria-hidden', 'true');
+      lastClone.setAttribute('aria-hidden', 'true');
+      firstClone.querySelectorAll('a, button').forEach(el => el.setAttribute('tabindex', '-1'));
+      lastClone.querySelectorAll('a, button').forEach(el => el.setAttribute('tabindex', '-1'));
+
+      track.insertBefore(lastClone, originalSlides[0]);
+      track.appendChild(firstClone);
+
+      // Índice en el track: 0 = clone último, 1..totalSlides = reales, totalSlides+1 = clone primero
+      let trackIndex = 1;
+      let isTransitioning = false;
+
+      function getLogicalIndex(idx) {
+        if (idx <= 0) return totalSlides - 1;
+        if (idx >= totalSlides + 1) return 0;
+        return idx - 1;
+      }
+
+      function updateDots(logicalIdx) {
+        dots.forEach((dot, i) => {
+          dot.classList.toggle('active', i === logicalIdx);
+        });
+      }
+
+      function applyTransform(offsetPx = 0, animate = true) {
+        if (animate) {
+          track.classList.remove('is-dragging');
+        } else {
+          track.classList.add('is-dragging');
+        }
+        track.style.transform = `translateX(calc(-${trackIndex * 100}% + ${offsetPx}px))`;
+      }
+
+      // Posición inicial en el primer panel real sin animación
+      applyTransform(0, false);
+      updateDots(0);
+
+      function snapIfClone() {
+        isTransitioning = false;
+        if (trackIndex === 0) {
+          trackIndex = totalSlides;
+          applyTransform(0, false);
+          void track.offsetWidth;
+        } else if (trackIndex === totalSlides + 1) {
+          trackIndex = 1;
+          applyTransform(0, false);
+          void track.offsetWidth;
+        }
+      }
+
+      track.addEventListener('transitionend', function (e) {
+        if (e.target !== track || e.propertyName !== 'transform') return;
+        snapIfClone();
+      });
+
+      function moveToTrackIndex(targetIdx) {
+        if (isTransitioning) {
+          snapIfClone();
+        }
+        // Limitar entre 0 y totalSlides + 1
+        if (targetIdx < 0) targetIdx = 0;
+        if (targetIdx > totalSlides + 1) targetIdx = totalSlides + 1;
+
+        trackIndex = targetIdx;
+        isTransitioning = true;
+        updateDots(getLogicalIndex(trackIndex));
+        applyTransform(0, true);
+      }
+
+      if (prevBtn) {
+        prevBtn.addEventListener('click', () => moveToTrackIndex(trackIndex - 1));
+      }
+      if (nextBtn) {
+        nextBtn.addEventListener('click', () => moveToTrackIndex(trackIndex + 1));
+      }
+      dots.forEach((dot) => {
+        dot.addEventListener('click', () => {
+          const targetLogical = Number(dot.dataset.slide);
+          moveToTrackIndex(targetLogical + 1);
+        });
+      });
+
+      // Soporte PC (arrastre con mouse)
+      let isPointerDown = false;
+      let startX = 0;
+      let deltaX = 0;
+      let preventedClick = false;
+
+      track.addEventListener('mousedown', function (e) {
+        if (e.button !== 0) return;
+        if (isTransitioning) {
+          snapIfClone();
+        }
+        isPointerDown = true;
+        preventedClick = false;
+        startX = e.clientX;
+        deltaX = 0;
+        track.classList.add('is-dragging');
+      });
+
+      window.addEventListener('mousemove', function (e) {
+        if (!isPointerDown) return;
+        deltaX = e.clientX - startX;
+        if (Math.abs(deltaX) > 6) {
+          preventedClick = true;
+        }
+        applyTransform(deltaX, false);
+      });
+
+      function finishMouseDrag() {
+        if (!isPointerDown) return;
+        isPointerDown = false;
+
+        if (Math.abs(deltaX) > 60) {
+          moveToTrackIndex(deltaX < 0 ? trackIndex + 1 : trackIndex - 1);
+        } else {
+          applyTransform(0, true);
+        }
+        deltaX = 0;
+      }
+
+      window.addEventListener('mouseup', finishMouseDrag);
+      window.addEventListener('mouseleave', finishMouseDrag);
+
+      track.addEventListener('click', function (e) {
+        if (preventedClick) {
+          e.preventDefault();
+          e.stopPropagation();
+          preventedClick = false;
+        }
+      }, true);
+
+      // Soporte Celular / Pantalla táctil
+      let touchStartX = 0;
+      let touchDeltaX = 0;
+      let isTouching = false;
+
+      track.addEventListener('touchstart', function (e) {
+        if (e.touches.length !== 1) return;
+        if (isTransitioning) {
+          snapIfClone();
+        }
+        isTouching = true;
+        touchStartX = e.touches[0].clientX;
+        touchDeltaX = 0;
+        track.classList.add('is-dragging');
+      }, {passive: true});
+
+      track.addEventListener('touchmove', function (e) {
+        if (!isTouching) return;
+        touchDeltaX = e.touches[0].clientX - touchStartX;
+        applyTransform(touchDeltaX, false);
+      }, {passive: true});
+
+      function finishTouchDrag() {
+        if (!isTouching) return;
+        isTouching = false;
+        if (Math.abs(touchDeltaX) > 45) {
+          moveToTrackIndex(touchDeltaX < 0 ? trackIndex + 1 : trackIndex - 1);
+        } else {
+          applyTransform(0, true);
+        }
+        touchDeltaX = 0;
+      }
+
+      track.addEventListener('touchend', finishTouchDrag, {passive: true});
+      track.addEventListener('touchcancel', finishTouchDrag, {passive: true});
+    })();
+  </script>
+
+  <footer class="site-footer" id="contacto">
+    <div class="footer-main">
+      <div class="footer-col">
+        <img src="9imagen.png" alt="Maitén Cooperativa de Crédito" class="footer-logo">
+      </div>
+
+      <div class="footer-info">
+        <p>
+          Tel: +54 9 11 7101-6617<br>
+          <a href="mailto:comercial@maitencoop.com.ar">comercial@maitencoop.com.ar</a><br>
+          <a href="mailto:comunicacion@maitencoop.com.ar">comunicacion@maitencoop.com.ar</a>
+        </p>
+        <p>
+          <strong>Matrícula INAES N° 29.971</strong> (Resolución 113.665/2005)<br>
+          Entidad N° 257 autorizada por la Caja de Jubilaciones y Pensiones de la Provincia de Córdoba.<br>
+          Código Gendarmería Nacional para créditos: 202.241.
+        </p>
+      </div>
+
+      <div class="footer-social">
+        <a href="https://www.facebook.com/maiten.cooperativa.ltda" target="_blank" rel="noopener noreferrer"
+          aria-label="Facebook">
+          <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/maiten.cooperativa/" target="_blank" rel="noopener noreferrer"
+          aria-label="Instagram">
+          <i class="fa-brands fa-instagram"></i>
+        </a>
+        <a href="https://api.whatsapp.com/send?phone=541171016617" target="_blank" rel="noopener noreferrer"
+          aria-label="WhatsApp">
+          <i class="fa-brands fa-whatsapp"></i>
+        </a>
+      </div>
+    </div>
+
+    <div class="footer-bottom">
+      <p>© 2026 Maitén Cooperativa de Crédito</p>
+    </div>
+  </footer>
+
+  <script>
+    (function () {
+      const toggle = document.getElementById("menuToggle");
+      const nav = document.getElementById("mobileNav");
+      const dropdown = document.getElementById("prestamosDropdown");
+      const arrowBtn = document.getElementById("prestamosArrow");
+      if (!toggle || !nav) return;
+
+      function setMenuState(abierto) {
+        nav.classList.toggle("is-open", abierto);
+        toggle.classList.toggle("is-open", abierto);
+        toggle.setAttribute("aria-expanded", abierto ? "true" : "false");
+        const icono = toggle.querySelector("i");
+        if (icono) {
+          icono.className = abierto ? "fa-solid fa-xmark" : "fa-solid fa-bars";
+        }
+        if (!abierto && dropdown && arrowBtn) {
+          dropdown.classList.remove("is-expanded");
+          arrowBtn.setAttribute("aria-expanded", "false");
+        }
+      }
+
+      if (arrowBtn && dropdown) {
+        arrowBtn.addEventListener("click", function (e) {
+          e.preventDefault();
+          e.stopPropagation();
+          const expandido = dropdown.classList.toggle("is-expanded");
+          arrowBtn.setAttribute("aria-expanded", expandido ? "true" : "false");
+        });
+      }
+
+      toggle.addEventListener("click", function () {
+        const abierto = !nav.classList.contains("is-open");
+        setMenuState(abierto);
+      });
+
+      nav.querySelectorAll("a").forEach(function (enlace) {
+        enlace.addEventListener("click", function () {
+          setMenuState(false);
+        });
+      });
+    })();
+
+    function irASeccion(hash) {
+      if (hash === "#ubicacion") {
+        const mapa = document.getElementById("ubicacion");
+        if (mapa) {
+          mapa.scrollIntoView({behavior: "smooth", block: "center"});
+        }
+      } else if (hash === "#contacto") {
+        window.scrollTo({
+          top: document.documentElement.scrollHeight,
+          behavior: "smooth"
+        });
+      }
+    }
+
+    document.querySelectorAll('a[href$="#ubicacion"], a[href$="#contacto"]').forEach(function (enlace) {
+      enlace.addEventListener("click", function (e) {
+        const destino = new URL(enlace.href, window.location.href);
+        const esMismoArchivo = destino.pathname.split("/").pop() === window.location.pathname.split("/").pop();
+        if (esMismoArchivo) {
+          e.preventDefault();
+          history.replaceState(null, "", destino.hash);
+          irASeccion(destino.hash);
+        }
+      });
+    });
+
+    if (window.location.hash === "#ubicacion" || window.location.hash === "#contacto") {
+      window.addEventListener("load", function () {
+        setTimeout(function () {
+          irASeccion(window.location.hash);
+        }, 80);
+      });
+    }
+  </script>
+
+</body>
+
+</html>
